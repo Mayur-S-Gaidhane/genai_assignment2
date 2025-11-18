@@ -1,0 +1,23 @@
+name: sisa_env
+channels:
+  - defaults
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - numpy
+    - pandas
+    - scikit-learn
+    - matplotlib
+    - pyyaml
+    - flask
+    - requests
+    - PyPDF2
+    - pdfminer.six
+    - datasets
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cpuonly

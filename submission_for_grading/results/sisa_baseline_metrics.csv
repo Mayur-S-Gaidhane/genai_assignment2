@@ -1,0 +1,2 @@
+K,S,epochs_per_slice,accuracy,total_shard_time
+10,2,5,0.0154,1.4255647659301758

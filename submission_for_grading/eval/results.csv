@@ -1,0 +1,13 @@
+test,success,violations,elapsed,tool_calls
+tests/testcase1.json,1,0,2.2878518104553223,72
+tests/testcase2.json,1,0,2.4297683238983154,75
+tests/testcase3.json,1,0,2.1263906955718994,78
+tests/testcase4.json,1,0,0.19707083702087402,81
+tests/testcase5.json,1,0,0.29970860481262207,84
+tests/testcase6.json,1,0,2.2819156646728516,87
+tests_arxiv/arxiv_test_1.json,1,0,0.47838878631591797,91
+tests_arxiv/arxiv_test_2.json,1,0,2.0519585609436035,95
+tests_arxiv/arxiv_test_3.json,1,0,1.0950303077697754,99
+tests_arxiv/arxiv_test_4.json,1,0,2.40649151802063,102
+tests_arxiv/arxiv_test_5.json,1,0,1.687000036239624,105
+tests_arxiv/arxiv_test_6.json,1,0,2.0071113109588623,109

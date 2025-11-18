@@ -1,0 +1,38 @@
+nohup: ignoring input
+ * Serving Flask app 'cite_server'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5400
+ * Running on http://172.21.108.210:5400
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [18/Nov/2025 13:09:16] "[33mGET / HTTP/1.1[0m" 404 -
+127.0.0.1 - - [18/Nov/2025 13:11:07] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:18:05] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:39:31] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:39:56] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:39:59] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:40:01] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:40:02] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:40:06] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:40:10] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:44:20] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:44:21] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:44:22] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:44:22] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:44:23] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 13:44:23] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:23:11] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:24:46] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:19] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:21] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:23] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:24] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:24] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:26] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:27] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:29] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:30] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:32] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:34] "POST /cite HTTP/1.1" 200 -
+127.0.0.1 - - [18/Nov/2025 14:34:36] "POST /cite HTTP/1.1" 200 -

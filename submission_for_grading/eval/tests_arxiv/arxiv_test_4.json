@@ -1,0 +1,4 @@
+{
+  "id": "arxiv4",
+  "text": "  We show that a determinant of Stirling cycle numbers counts unlabeled acyclic\nsingle-source automata. The proof involves a bijection from these automata to\ncertain marked lattice paths and a sign-reversing involution to evaluate the\ndeterminant.\n"
+}
